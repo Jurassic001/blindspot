@@ -1,0 +1,13 @@
+### Altium ###
+__Previews/
+History/
+Project Logs*/
+Project Outputs*/
+*.PcbDoc.htm
+*.ldb
+*.metadata
+*.PrjPcbStructure
+*.PrjMbdStructure
+CompareHistory/
+*.pdf
+
